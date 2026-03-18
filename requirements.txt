@@ -1,0 +1,7 @@
+customtkinter
+requests
+Pillow
+windnd
+tkinterdnd2
+certifi
+urllib3
